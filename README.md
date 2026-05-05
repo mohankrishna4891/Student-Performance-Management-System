@@ -115,4 +115,8 @@ java Main
 
 - File storage
 - Database integration
+<<<<<<< HEAD
 - GUI/Web version
+=======
+- GUI/Web version
+>>>>>>> c0dec4e83bddba0fe2e11d999fd5744b00d70b52
